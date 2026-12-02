@@ -1,0 +1,8 @@
+.venv
+venv
+node_modules
+.env
+backend/chroma_db
+backend/model_cache
+dist
+__pycache__
