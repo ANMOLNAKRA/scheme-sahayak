@@ -6,6 +6,9 @@ from rag import answer, collection
 app = FastAPI(title="Scheme Sahayak API")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
+@app.get("/")
+def root():
+    return {"service": "Scheme Sahayak API", "docs": "/docs", "health": "/health"}
 
 class Msg(BaseModel):
     role: str
